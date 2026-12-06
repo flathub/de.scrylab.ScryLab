@@ -29,7 +29,7 @@ modules:
 
     sources:
       - type: archive
-        url: https://releases.scrylab.de/linux/ScryLab-0.7.2-linux-x86_64.tar.gz
-        sha256: b8464e152107a387916e1524eb9822b7ce9dd22d0c9147a12563ae3065a31492
+        url: https://releases.scrylab.de/linux/ScryLab-0.7.3-hotfix-linux-x86_64.tar.gz
+        sha256: 3d934a6b047648e1b79d0bc090f74d68bd92b258bec546fa6ce7d4b38576d099
       - type: file
         path: scrylab-wrapper.sh
